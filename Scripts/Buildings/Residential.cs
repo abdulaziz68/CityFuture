@@ -27,14 +27,15 @@ namespace CityFuture.Buildings{
 		#region implemented abstract members of Building
 		public override int buildingUpgrade()
 		{
-			//int maxSize = 
-
-			throw new System.NotImplementedException ();
+			int population = kids + elders + adults;
+			int progress = Mathf.Clamp(population / 2, 1, 5);
+			ApplyUpgradeProgress(progress, 10);
+			return getLevel();
 		}
 
 		public override int calculateLevel ()
 		{
-			throw new System.NotImplementedException ();
+			return getLevel();
 		}
 
 		#endregion
