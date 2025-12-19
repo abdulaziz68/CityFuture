@@ -28,13 +28,14 @@ namespace CityFuture.Buildings{
 		#region implemented abstract members of Building
 		//TODO implement method
 		public override int buildingUpgrade(){
-			
-			throw new System.NotImplementedException ();
+			int progress = Mathf.Clamp(employees / 5, 1, 6);
+			ApplyUpgradeProgress(progress, 12);
+			return getLevel();
 		}
 		
 		public override int calculateLevel ()
 		{
-			throw new System.NotImplementedException ();
+			return getLevel();
 		}
 		#endregion
 	}
